@@ -1,12 +1,13 @@
-DAO\ProductoDAO.class
 Modelo\DetalleCuenta.class
-Util\GenerarPDF.class
-Modelo\Conexion.class
 Vista\Factura.class
-Modelo\Producto.class
 Vista\Factura$1.class
 DAO\CuentaCobroDAO.class
 Controlador\ControladorCuentaCobro.class
 Modelo\CuentaCobro.class
+DAO\ProductoDAO.class
+Vista\Factura$2.class
+Util\GenerarPDF.class
+Modelo\Conexion.class
+Modelo\Producto.class
 Principal\Main.class
 Controlador\ControladorCuentaCobro$1.class
